@@ -1,0 +1,10 @@
+[package]
+name = "omnictf-shabal-cracker"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+digest = "0.10"
+rayon = "1.10"
+sha2 = "0.10"
+shabal = "0.5"
